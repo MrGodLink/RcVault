@@ -2,7 +2,7 @@
 
 [#rcvault](#rcvault)
 
-[English]()https://github.com/MrGodLink/RcVault/main/README.md) | **Italiano**
+[English](https://github.com/MrGodLink/RcVault/main/README.md) | **Italiano**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/MrGodLink/RcVault/blob/main/LICENSE) [![Version](https://img.shields.io/badge/version-1.1.1-green)](#) [![Platform](https://img.shields.io/badge/Platform-Browser%20%2F%20Chrome%2FEdge-blue)](#)
 
