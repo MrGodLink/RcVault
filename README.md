@@ -5,7 +5,7 @@
 **English** | [Italiano](https://github.com/MrGodLink/RcVault//blob/main/README.it.md)
 
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/MrGodLink/RcVault/main/LICENSE) [![Version](https://img.shields.io/badge/version-1.1.1-green)](#) [![Platform](https://img.shields.io/badge/Platform-Browser%20%2F%20Chrome%2FEdge-blue)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/MrGodLink/RcVault/main/LICENSE) [![Version](https://img.shields.io/badge/version-1.2.1-green)](#) [![Platform](https://img.shields.io/badge/Platform-Browser%20%2F%20Chrome%2FEdge-blue)](#)
 
 **Your documents, encrypted on your own disk — nowhere else.** RcVault is a single-page, password-protected document vault that runs entirely in your browser: no account, no server, no cloud. Pick a folder, set a password, and every file you add is encrypted with AES-256-GCM before it ever touches the disk.
 

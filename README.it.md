@@ -2,9 +2,9 @@
 
 [#rcvault](#rcvault)
 
-[English](https://github.com/MrGodLink/RcVault/blob/main/README.md) | **Italiano**
+[English](https://github.com/MrGodLink/RcVault/main/README.md) | **Italiano**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/MrGodLink/RcVault/blob/main/LICENSE) [![Version](https://img.shields.io/badge/version-1.1.1-green)](#) [![Platform](https://img.shields.io/badge/Platform-Browser%20%2F%20Chrome%2FEdge-blue)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/MrGodLink/RcVault/blob/main/LICENSE) [![Version](https://img.shields.io/badge/version-1.2.1-green)](#) [![Platform](https://img.shields.io/badge/Platform-Browser%20%2F%20Chrome%2FEdge-blue)](#)
 
 **I tuoi documenti, crittografati sul tuo disco: da nessun'altra parte.** RcVault è un archivio di documenti protetto da password che funziona interamente all'interno del tuo browser: nessun account, nessun server, nessun cloud. Seleziona una cartella, imposta una password e ogni file che aggiungerai verrà crittografato con AES-256-GCM prima ancora di essere salvato sul disco.
 
